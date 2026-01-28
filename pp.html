@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AutoDrive | Premium Cars</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="p.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">AutoDrive</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Cars</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Drive the Future</h2>
+      <p>Discover luxury, performance, and innovation</p>
+      <button>Explore Cars</button>
+    </div>
+  </section>
+
+  <!-- Filter -->
+  <section class="filter">
+    <label>Max Price: $</label>
+    <input type="range" id="priceFilter" min="20000" max="100000" value="100000">
+    <span id="priceValue">100000</span>
+  </section>
+
+  <!-- Car Listing -->
+  <section class="cars" id="carList"></section>
+
+  <footer>
+    <p>© 2026 AutoDrive. All rights reserved.</p>
+  </footer>
+
+  <script src="p.js"></script>
+</body>
+</html>
